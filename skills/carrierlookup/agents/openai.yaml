@@ -1,0 +1,7 @@
+interface:
+  display_name: "CarrierLookup"
+  short_description: "CarrierLookup · Lookup phone carriers and line types"
+  default_prompt: "请用 $carrierlookup 完成以下检测并返回结果和扣费明细。帮我查这批手机号的原始运营商和号码类型。"
+
+policy:
+  allow_implicit_invocation: true

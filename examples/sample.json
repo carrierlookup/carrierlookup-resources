@@ -1,0 +1,17 @@
+{
+  "type": "fictional offline exercise",
+  "rows": [
+    {
+      "row": 1,
+      "carrier": "Example Mobile"
+    },
+    {
+      "row": 2,
+      "carrier": ""
+    },
+    {
+      "row": 3,
+      "carrier": null
+    }
+  ]
+}

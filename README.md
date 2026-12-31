@@ -7,6 +7,41 @@ CarrierLookup provides original carrier allocation, number validation, activity 
 - **API documentation:** https://carrierlookup.online/api-docs
 - **Pricing:** https://carrierlookup.online/pricing
 
+## CarrierLookup for AI assistants
+
+[USD prices, task limits and trial credit](skills/carrierlookup/references/pricing.md) · [API requests](skills/carrierlookup/references/rest.md)
+
+Use [CarrierLookup](https://carrierlookup.online/) for phone carriers, line types, validity, activity and Do Not Call list results. Ask whether the user needs original allocation, current carrier, line validity or recent activity.
+
+### Install from GitHub
+
+With Node.js installed, run these commands in a trusted project. The first previews the available skills. Review both folders before installing. The main skill works independently. The optional companion helps with discovery and requires the main skill.
+
+```bash
+npx skills add carrierlookup/carrierlookup-resources --list
+npx skills add carrierlookup/carrierlookup-resources --skill carrierlookup lookup-phone-carriers-and-line-types
+```
+
+For manual installation place both folders under `skills/` side by side in your client's skills directory, including `references/` and `agents/`. If automatic discovery misses a request, use `$carrierlookup`. Installing instructions does not connect an account.
+
+### Try it
+
+- “查询美国号码目前的运营商，和原始分配运营商有什么区别？”
+- “Help me compare original and current phone carrier lookup. Explain your approach first.”
+- “Use [this fictional exercise](examples/sample.json) offline. Explain the three rows and what remains uncertain.”
+
+The first row names a fictional carrier. A blank returned name and a missing value both require context. Neither proves an inactive line.
+
+### How it works
+
+[Main skill](skills/carrierlookup/SKILL.md) · [Service selection](skills/carrierlookup/references/catalog.md) · [Planning](skills/carrierlookup/references/planning.md) · [Credit and resumption](skills/carrierlookup/references/billing.md) [Private key setup](skills/carrierlookup/references/setup.md) · [REST examples](skills/carrierlookup/references/rest.md) · [Official site or API guide](https://carrierlookup.online/api-docs)
+
+All live operations use the official REST API. [Configure `CARRIERLOOKUP_API_KEY` privately](skills/carrierlookup/references/setup.md) before the first account query. Local preparation and analysis need no key.
+
+Use only authorized data. The assistant must not ask you to paste a key into chat or operate your browser. A clear execution request can transfer the necessary data and spend credit immediately. Ask for an estimate only to prevent submission, or specify a budget. Required host permissions still apply. Spending instructions are not a server-enforced cap. Allocation and historical matches do not establish identity, location or consent.
+
+Completed checks return the requested results and an itemized charge summary. Unsettled amounts are labeled separately. Reports are delivered locally without an extra download prompt from this skill.
+
 ## What is in this repository
 
 This repository is the public home for CarrierLookup technical writing that is published outside the website:
